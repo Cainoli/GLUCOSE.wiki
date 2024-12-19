@@ -33,6 +33,8 @@ We welcome contributions to the GLUCOSE project! Follow these guidelines to get 
 > * feat: add grid-based inventory system
 > * fix: resolve crash on quest start
 
+See also: [Code Standards](https://github.com/Cainoli/GLUCOSE/wiki/CodeStandards)
+
 ---
 
 ## Reporting Issues
